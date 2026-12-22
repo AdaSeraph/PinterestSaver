@@ -1,0 +1,40 @@
+# Agent / local orchestration metadata (repo is PUBLIC)
+.agents/
+PROJECT.md
+TEST_READY.md
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-dev/
+*.map
+
+# Test & coverage artifacts
+coverage/
+.vitest/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+
+# TypeScript / lint / tool caches
+*.tsbuildinfo
+.eslintcache
+.cache/
+
+# Logs & env
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
